@@ -128,7 +128,7 @@ async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
 
           <label className="mt-6 flex items-start gap-3 text-sm text-zinc-600">
             <input required type="checkbox" className="mt-1 h-4 w-4 accent-blue-700" />
-            개인정보 수집 및 상담 목적 연락에 동의합니다.
+            개인정보 수집 및 이용에 동의합니다. 입력하신 정보는 매물 상담 및 중개 의뢰 확인 목적으로만 사용됩니다.
           </label>
 
           <button

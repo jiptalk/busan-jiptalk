@@ -10,6 +10,7 @@ export const properties = [
     maintenance: "관리비 5~10만원",
     floor: "2층",
     moveIn: "즉시입주",
+    image: "/rooms/room1.jpg",
     options: ["풀옵션", "전입신고 가능", "준신축급"],
     description:
       "아파트 내 오피스텔로 보안이 좋고, 준신축급 컨디션과 고급 인테리어가 장점입니다. 에어컨, 세탁기, 냉장고 등 기본 옵션이 갖춰져 있습니다.",
@@ -26,6 +27,7 @@ export const properties = [
     maintenance: "관리비 9만원 전후",
     floor: "2층",
     moveIn: "즉시입주",
+    image: "",
     options: ["풀옵션", "즉시입주", "오피스텔"],
     description:
       "비스타동원 내 오피스텔 매물입니다. 풀옵션으로 바로 입주하기 좋으며, 깔끔한 컨디션의 주거용 매물입니다.",
@@ -42,6 +44,7 @@ export const properties = [
     maintenance: "관리비 15만원",
     floor: "2층",
     moveIn: "입주 협의",
+    image: "",
     options: ["재건축 추진중", "대단지", "28A 타입"],
     description:
       "재건축 추진중인 대단지 아파트 매물입니다. 실거주와 향후 가치까지 함께 검토해볼 수 있는 매물입니다.",

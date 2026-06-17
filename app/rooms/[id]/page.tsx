@@ -49,9 +49,17 @@ export default async function RoomDetailPage({ params }: PageProps) {
       <section className="mx-auto max-w-6xl px-6 py-10">
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
           <div>
-            <div className="flex h-[420px] items-center justify-center rounded-[2rem] bg-gradient-to-br from-blue-100 to-slate-100 text-blue-900 shadow-sm ring-1 ring-black/5">
-              사진 준비중
-            </div>
+{property.image ? (
+  <img
+    src={property.image}
+    alt={property.title}
+    className="h-[420px] w-full rounded-[2rem] object-cover shadow-sm ring-1 ring-black/5"
+  />
+) : (
+  <div className="flex h-[420px] items-center justify-center rounded-[2rem] bg-gradient-to-br from-blue-100 to-slate-100 text-blue-900 shadow-sm ring-1 ring-black/5">
+    사진 준비중
+  </div>
+)}
 
             <div className="mt-8 rounded-[2rem] bg-white p-8 shadow-sm ring-1 ring-black/5">
               <p className="mb-3 inline-flex rounded-full bg-blue-50 px-3 py-1 text-sm font-bold text-blue-800">

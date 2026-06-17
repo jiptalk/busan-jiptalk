@@ -166,9 +166,17 @@ export default function Home() {
               key={item.id}
               className="overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-black/5 transition hover:-translate-y-1 hover:shadow-xl"
             >
-              <div className="flex h-52 items-center justify-center bg-gradient-to-br from-blue-100 to-slate-100 text-blue-900">
-                사진 준비중
-              </div>
+{item.image ? (
+  <img
+    src={item.image}
+    alt={item.title}
+    className="h-52 w-full object-cover"
+  />
+) : (
+  <div className="flex h-52 items-center justify-center bg-gradient-to-br from-blue-100 to-slate-100 text-blue-900">
+    사진 준비중
+  </div>
+)}
 
               <div className="p-6">
                 <div className="mb-3 inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-800">
